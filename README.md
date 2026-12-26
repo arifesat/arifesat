@@ -5,7 +5,9 @@
   <img src="https://komarev.com/ghpvc/?username=arifesat&label=Profile%20views&color=690eb4&style=flat" alt="profile views" />
 </p>
 
-<img align="right" src="https://user-images.githubusercontent.com/74038190/212745723-c7c386dc-108c-4a50-9c76-0f90afb2c0fa.gif" width="240">
+<!-- height = GIF margin-top -->
+<img align="right" width="75%" height="26" src="https://upload.wikimedia.org/wikipedia/commons/c/ca/1x1.png" alt="" />
+<img align="right" width="266" src="https://user-images.githubusercontent.com/74038190/212745723-c7c386dc-108c-4a50-9c76-0f90afb2c0fa.gif" alt="gif" />
 
 ### About me
 
