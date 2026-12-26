@@ -13,7 +13,7 @@
 - 🔬 Building tools for CT image reconstruction and 3D visualization.
 - 🔌 I like the full path from a microcontroller to the screen: ESP32 and STM32 firmware, serial links and desktop control apps
 - 🧱 Also ship full-stack apps: .NET, Flutter, Angular, React and Supabase
-- ⚡ I love FOSS and Linux
+- ⚡ I love FOSS
 
 <br clear="right"/>
 
