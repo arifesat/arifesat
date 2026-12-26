@@ -5,7 +5,7 @@
   <img src="https://komarev.com/ghpvc/?username=arifesat&label=Profile%20views&color=690eb4&style=flat" alt="profile views" />
 </p>
 
-<img align="right" src="https://user-images.githubusercontent.com/74038190/212745723-c7c386dc-108c-4a50-9c76-0f90afb2c0fa.gif" width="120">
+<img align="right" src="https://user-images.githubusercontent.com/74038190/212745723-c7c386dc-108c-4a50-9c76-0f90afb2c0fa.gif" width="240">
 
 ### About me
 
