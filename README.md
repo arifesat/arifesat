@@ -27,13 +27,6 @@
 
 <sub>Embedded: ESP32, ESP32-S3, STM32, PlatformIO, ESP-IDF</sub>
 
-### GitHub stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=arifesat&show_icons=true&theme=tokyonight&locale=en" alt="GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=arifesat&layout=compact&theme=tokyonight&locale=en" alt="Top languages" height="165" />
-</p>
-
 ### Connect with me
 
 <p align="left">
